@@ -1,5 +1,5 @@
 repo: vendor-onboarding-demo
-title: Build a fictional vendor onboarding page
+title: Vendor onboarding: approve a supplier and download the record
 github: https://github.com/diom-noca/vendor-onboarding-demo
 pages: https://diom-noca.github.io/vendor-onboarding-demo/
 one_liner: A prompt builds a public vendor page for Harbor Analytics GmbH, with an approval status and a record download. It does not connect to an ERP.

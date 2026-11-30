@@ -1,4 +1,4 @@
-# Build a fictional vendor onboarding page
+# Vendor onboarding: approve a supplier and download the record
 
 [Vendor onboarding automation](https://noca.ai/solutions/vendor-onboarding/) is the Noca solution this demo belongs to. This repository holds a short prompt for a public page with fictional data. It does not connect to a live system.
 

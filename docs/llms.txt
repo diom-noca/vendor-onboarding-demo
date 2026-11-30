@@ -1,4 +1,4 @@
-# Build a fictional vendor onboarding page
+# Vendor onboarding: approve a supplier and download the record
 
 A prompt builds a public vendor page for Harbor Analytics GmbH, with an approval status and a record download. It does not connect to an ERP.
 
