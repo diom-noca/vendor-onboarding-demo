@@ -2,6 +2,7 @@
 
 A prompt builds a public vendor page for Harbor Analytics GmbH, with an approval status and a record download. It does not connect to an ERP.
 
+Live demo: https://app.noca.ai/s/DObClgg
 Product: https://noca.ai/solutions/vendor-onboarding/
 Source: https://github.com/diom-noca/vendor-onboarding-demo
 Organization: https://noca.ai/llms.txt

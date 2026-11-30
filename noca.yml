@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/vendor-onboarding-demo/
 one_liner: A prompt builds a public vendor page for Harbor Analytics GmbH, with an approval status and a record download. It does not connect to an ERP.
 product: Vendor onboarding automation
 product_url: https://noca.ai/solutions/vendor-onboarding/
-demo_url:
+demo_url: https://app.noca.ai/s/DObClgg
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=vendor-onboarding-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=vendor-onboarding-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live page linked in this repo. It shows the fictional supplier and does not connect to a live ERP.
   - q: Does this demo connect to a live ERP?
     a: No. Harbor Analytics GmbH, Northwind Labs, and Maya Cohen are fictional. Do not add a live ERP connection to this sample.
   - q: What should happen when the approval status changes?
